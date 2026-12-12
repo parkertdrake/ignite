@@ -5,7 +5,7 @@ Personal finance web application.
 ## Structure
 
 - `frontend/` — React + Vite SPA (TypeScript, vitest).
-- `backend/` — FastAPI stub (Python 3.12, pytest).
+- `backend/` — FastAPI API + Postgres via SQLAlchemy/Alembic (Python 3.12, pytest).
 - `deployment/` — Helm chart, Concourse CI, secrets bootstrap.
 
 ## Local development

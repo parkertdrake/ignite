@@ -6,8 +6,8 @@ HTTP contract in `schemas/`. The shared `get_session` dependency is in
 middleware, and router registration.
 
 On startup (when database_url is set) the app runs `alembic upgrade
-head` so the schema is migrated before serving. No tables yet — the
-machinery is in place for budgets, holdings, and simulation data.
+head` so the schema is migrated before serving (budgets, earnings,
+savings, taxes, spending — see `alembic/versions/`).
 """
 import asyncio
 import logging

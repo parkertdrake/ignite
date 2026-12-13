@@ -1210,3 +1210,32 @@ body {
     border-right: 1px solid var(--border);
   }
 }
+
+/* Landing-page greeting banner. */
+.greeting-banner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+  padding: 20px 24px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(249, 115, 22, 0.18), rgba(16, 185, 129, 0.12));
+}
+
+.greeting-flame {
+  font-size: 2.25rem;
+  line-height: 1;
+}
+
+.greeting-text {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.greeting-date {
+  margin: 4px 0 0;
+  color: var(--text-muted);
+}

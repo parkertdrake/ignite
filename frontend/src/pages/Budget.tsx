@@ -3,6 +3,7 @@ import { useNavigate } from "react-router-dom";
 import { Budget as BudgetModel, useActivateBudget, useBudgets, useCreateBudget } from "../api/budgets";
 import CloneBudgetDialog from "../components/CloneBudgetDialog";
 import DeleteBudgetDialog from "../components/DeleteBudgetDialog";
+import GreetingBanner from "../components/GreetingBanner";
 import SummaryHeader from "../components/SummaryHeader";
 import { CheckIcon, CopyIcon, TrashIcon } from "../components/icons";
 
@@ -31,6 +32,7 @@ export default function Budget() {
 
   return (
     <section className="page-section">
+      <GreetingBanner />
       <div className="section-head">
         <div>
           <h2>Budget</h2>
